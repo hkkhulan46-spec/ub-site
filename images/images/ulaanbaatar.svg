@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Улаанбаатар – Бидний тухай</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Бидний тухай</h1>
+  <p>Энэ сайт болон хотын товч мэдээлэл</p>
+</header>
+<nav>
+  <a href="index.html">Нүүр</a>
+  <a href="about.html">Бидний тухай</a>
+</nav>
+<main>
+  <h2>Сайтын тухай</h2>
+  <p>Энэ сайтыг ITCS100 хичээлийн 4 дүгээр семинарт зориулан HTML, CSS ашиглан бүтээв. Зорилго нь Улаанбаатар хотыг энгийнээр танилцуулах юм.</p>
+  <h2>Хотын товч мэдээлэл</h2>
+  <table>
+    <h2>Холбоо барих</h2>
+  <ul>
+    <li>Нэр: Оюутны нэр</li>
+    <li>Имэйл: таны.имэйл@num.edu.mn</li>
+  </ul>
+  <p><a href="index.html">← Нүүр хуудас руу буцах</a></p>
+</main>
+<footer>ITCS100 · Семинар 4</footer>
+</body>
+</html>
